@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🌙 Lorine & Liam - Univers Infini XXL</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Great+Vibes&display=swap');
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+  font-family:'Poppins',sans-serif;
+  background:linear-gradient(180deg,#0b0b0c,#1b1a1f,#2a2a2f);
+  color:white;
+  overflow-x:hidden;
+  scroll-behavior:smooth;
+}
+header{
+  position:fixed;
+  top:0;left:0;width:100%;
+  display:flex;justify-content:space-between;align-items:center;
+  padding:20px 40px;
+  background:rgba(0,0,0,0.6);backdrop-filter:blur(10px);
+  z-index:1000;
+}
+header h1{font-family:'Great Vibes',cursive;font-size:2em;color:#ffb3d9;}
+nav a{margin:0 12px;text-decoration:none;color:#ddd;font-weight:500;transition:.3s;font-size:0.9em;}
+nav a:hover{color:#ffb3d9;}
+section{padding:120px 40px;min-height:100vh;position:relative;}
+.hero{background:url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;}
+.hero::after{content:"";position:absolute;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.7);}
+.hero-content{position:relative;z-index:2;}
+.hero h2{font-size:3em;font-family:'Great Vibes',cursive;color:#ffb3d9;margin-bottom:15px;}
+.hero p{font-size:1.2em;color:#fff;margin-bottom:25px;}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px;margin-top:60px;}
+.card{background:rgba(255,255,255,0.05);border-radius:20px;padding:25px;transition:transform 0.3s;box-shadow:0 0 15px rgba(255,179,217,0.1);}
+.card:hover{transform:translateY(-10px);}
+.card h3{color:#ffb3d9;margin-bottom:10px;}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;margin-top:40px;}
+.gallery img{width:100%;border-radius:20px;transition:transform 0.3s;}
+.gallery img:hover{transform:scale(1.05);}
+footer{text-align:center;padding:40px;background:rgba(0,0,0,0.6);color:#aaa;font-size:0.9em;}
+.music-player{text-align:center;margin-top:40px;}
+audio{margin-top:15px;width:80%;max-width:400px;}
+.button{display:inline-block;padding:12px 25px;background:#ffb3d9;color:#000;border-radius:20px;font-weight:600;cursor:pointer;margin-top:20px;transition:.3s;text-decoration:none;}
+.button:hover{background:#ff80c0;color:#fff;}
+.secret{color:#ffb3d9;cursor:pointer;}
+h2.section-title{font-size:2.5em;color:#ffb3d9;margin-bottom:25px;text-align:center;}
+</style>
+</head>
+<body>
+
+<header>
+<h1>♡ Lorine & Liam ♡</h1>
+<nav>
+<a href="#home">Accueil</a>
+<a href="#about">Toi</a>
+<a href="#liam">Liam</a>
+<a href="#memories">Souvenirs</a>
+<a href="#gallery">Galerie</a>
+<a href="#safeplace">Safe Place</a>
+<a href="#extras">Surprises</a>
+<a href="#poems">Poèmes</a>
+<a href="#quotes">Citations</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<div class="hero-content">
+<h2>Bienvenue dans ton univers, Lorine</h2>
+<p>Un espace infini rien que pour toi, rempli de nous, de souvenirs et de surprises.</p>
+<a class="button" href="#about">Commencer l'aventure</a>
+</div>
+</section>
+
+<section id="about">
+<h2 class="section-title">🌷 À propos de toi</h2>
+<div class="cards">
+<div class="card">
+<h3>Ton essence</h3>
+<p>Chill, drôle, romantique, avec une âme d’artiste. Douce mais rebelle, lumineuse même dans l’ombre.</p>
+</div>
+<div class="card">
+<h3>Ce que tu aimes</h3>
+<p>Photo, musique, nature, moments vrais, rires spontanés, et bras où tu te sens à ta place.</p>
+</div>
+<div class="card">
+<h3>Ton univers</h3>
+<p>Lana Del Rey, Cigarettes After Sex, mélancolie douce, rêves infinis, et un cœur immense.</p>
+</div>
+<div class="card">
+<h3>Petits plaisirs</h3>
+<p>Un café chaud, un coucher de soleil, un sourire secret, un chat qui passe, un moment suspendu.</p>
+</div>
+<div class="card">
+<h3>Complexités & Beautés</h3>
+<p>Ton esprit sensible, tes doutes, tes forces cachées. Tout ça fait de toi une personne rare et fascinante.</p>
+</div>
+</div>
+</section>
+
+<section id="liam">
+<h2 class="section-title">💫 Liam</h2>
+<div class="cards">
+<div class="card">
+<h3>Son regard sur toi</h3>
+<p>"Elle est unique. Elle me calme, elle me fait rire, elle me rend meilleur. Elle est tout."</p>
+</div>
+<div class="card">
+<h3>Vous deux</h3>
+<p>Depuis le CM1, une amitié qui a évolué en amour. Des rires d’enfants aux promesses silencieuses.</p>
+</div>
+<div class="card">
+<h3>Lui</h3>
+<p>Patient, drôle, loyal, romantique. Il t’a choisie, et c’est clair pour lui que tu es tout.</p>
+</div>
+<div class="card">
+<h3>Vos moments</h3>
+<p>Promenades, blagues nulles, câlins secrets, musiques partagées et silences compris.</p>
+</div>
+<div class="card">
+<h3>Petit mot secret</h3>
+<p class="secret" onclick="alert('💌 Liam t’aime plus que tout 💌')">Clique ici pour une surprise 💖</p>
+</div>
+</div>
+</section>
+
+<section id="memories">
+<h2 class="section-title">🕊 Souvenirs & Moments</h2>
+<div class="cards">
+<div class="card">
+<h3>Le début</h3>
+<p>18 novembre 2024, 15h30. Le moment où tout a basculé vers un "nous".</p>
+</div>
+<div class="card">
+<h3>Petits trucs</h3>
+<p>Discussions tardives, regards complices, "t’es bête" qui veut dire "je t’aime".</p>
+</div>
+<div class="card">
+<h3>Rêves</h3>
+<p>Maison calme, nature, rires, aventures simples mais sincères. Rien d’extraordinaire pour le monde, mais tout pour vous.</p>
+</div>
+<div class="card">
+<h3>Souvenirs doux</h3>
+<p>Premiers chocolats chauds partagés, premiers fous rires incontrôlables, premières musiques écoutées ensemble.</p>
+</div>
+<div class="card">
+<h3>Été 2025</h3>
+<p>Balades au soleil, glaces partagées, photos volées, souvenirs gravés.</p>
+</div>
+<div class="card">
+<h3>Moments drôles</h3>
+<p>Les blagues débiles, les fous rires jusqu’aux larmes, les danses absurdes dans la chambre.</p>
+</div>
+</div>
+</section>
+
+<section id="gallery">
+<h2 class="section-title">📸 Galerie</h2>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=600&q=80" alt="love">
+<img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80" alt="couple">
+<img src="https://images.unsplash.com/photo-1522205408450-add114ad53fe?auto=format&fit=crop&w=600&q=80" alt="friends">
+<img src="https://images.unsplash.com/photo-1533055640609-24b498dfd04b?auto=format&fit=crop&w=600&q=80" alt="nature">
+<img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=600&q=80" alt="fun">
+<img src="https://images.unsplash.com/photo-1529253355930-c79a5a3f7e34?auto=format&fit=crop&w=600&q=80" alt="magic">
+<img src="https://images.unsplash.com/photo-1529655683826-aba9b3e77383?auto=format&fit=crop&w=600&q=80" alt="sunset">
+<img src="https://images.unsplash.com/photo-1533227268428-f9ed0909b7f0?auto=format&fit=crop&w=600&q=80" alt="nature walk">
+</div>
+</section>
+
+<section id="safeplace">
+<h2 class="section-title">🌙 Ta Safe Place</h2>
+<p>Respire. Ici, pas de jugement. Pas de peur. Juste toi, entourée d’amour, de douceur et de paix.  
+Ce site est ton refuge, créé par ceux qui t’aiment.</p>
+
+<div class="music-player">
+<h3>🎧 Musique pour toi</h3>
+<p>“Apocalypse” - Cigarettes After Sex</p>
+<audio controls>
+<source src="https://cdn.pixabay.com/audio/2022/03/15/audio_17b6518c69.mp3" type="audio/mp3">
+</audio>
+</div>
+
+<div class="cards">
+<div class="card">
+<h3>Respire</h3>
+<p>Chaque section, chaque image, chaque mot est là pour que tu te sentes bien.</p>
+</div>
+<div class="card">
+<h3>Moment pour toi</h3>
+<p>Ferme les yeux, écoute la musique, imagine Liam à côté, et savoure.</p>
+</div>
+<div class="card">
+<h3>Message secret</h3>
+<p class="secret" onclick="alert('💌 Liam t’aime infiniment 💌')">Clique ici pour un secret 💖</p>
+</div>
+<div class="card">
+<h3>Ambiance relax</h3>
+<p>Un espace où tu peux revenir quand tout devient trop lourd. Safe, calme, juste toi.</p>
+</div>
+</div>
+</section>
+
+<section id="extras">
+<h2 class="section-title">✨ Surprises & Extras</h2>
+<div class="cards">
+<div class="card">
+<h3>Mini-jeu</h3>
+<p class="secret" onclick="alert('🎲 Easter egg trouvé ! 🎲')">Clique pour découvrir 🎁</p>
+</div>
+<div class="card">
+<h3>Messages doux</h3>
+<p class="secret" onclick="alert('💫 "Toujours là pour toi, Lorine." - Liam 💫')">Lire un message secret 💌</p>
+</div>
+<div class="card">
+<h3>Photo cachée</h3>
+<p class="secret" onclick="alert('📸 Moment volé au temps, juste pour toi 📸')">Découvrir une photo secrète 😏</p>
+</div>
+<div class="card">
+<h3>Animation magique</h3>
+<p class="secret" onclick="alert('✨ Une petite étincelle pour illuminer ta journée ✨')">Clique ici 💫</p>
+</div>
+</div>
+</section>
+
+<section id="poems">
+<h2 class="section-title">🖋 Poèmes pour toi</h2>
+<div class="cards">
+<div class="card">
+<h3>Poème 1</h3>
+<p class="secret" onclick="alert('🌸 Dans tes yeux je vois l’univers 🌸')">Clique pour lire 🌺</p>
+</div>
+<div class="card">
+<h3>Poème 2</h3>
+<p class="secret" onclick="alert('💖 Ton sourire est un soleil qui éclaire mes nuits 💖')">Clique pour lire 💕</p>
+</div>
+<div class="card">
+<h3>Poème 3</h3>
+<p class="secret" onclick="alert('🌙 Même dans l’obscurité, tu brilles plus fort que les étoiles 🌙')">Clique pour lire 🌟</p>
+</div>
+</div>
+</section>
+
+<section id="quotes">
+<h2 class="section-title">💬 Citations & mots doux</h2>
+<div class="cards">
+<div class="card">
+<h3>Citation 1</h3>
+<p class="secret" onclick="alert('💌 "Tu es ma lumière dans tout ce noir." - Liam 💌')">Découvrir</p>
+</div>
+<div class="card">
+<h3>Citation 2</h3>
+<p class="secret" onclick="alert('💫 "Chaque jour à tes côtés est un cadeau." - Liam 💫')">Découvrir</p>
+</div>
+<div class="card">
+<h3>Citation 3</h3>
+<p class="secret" onclick="alert('🌸 "Lorine, tu es unique et parfaite à ta manière." - Liam 🌸')">Découvrir</p>
+</div>
+<div class="card">
+<h3>Citation 4</h3>
+<p class="secret" onclick="alert('✨ "Avec toi, tout devient magique." - Liam ✨')">Découvrir</p>
+</div>
+</div>
+</section>
+
+<footer>
+<p>Fait avec 💋 par une IA pour Lorine & Liam — 2025</p>
+</footer>
+
+</body>
+</html>
